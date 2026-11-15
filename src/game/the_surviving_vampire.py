@@ -18,14 +18,6 @@ from game.audio import DEMON_SPAWN_SOUND
 
 # TODO: Add new weapon image for sideshot
 
-# TASK: add a pause menu 
-# 1: when esc is pressed, pause game, when pressed again, resume (done)
-# 2: Add a pause menu,
-    # - "Game Paused"
-    # - button to return to main menu
-    # - press esc to resume
-# 3. make the exit button clickable
-
 class Game:
     def __init__(self):
         self.running = True

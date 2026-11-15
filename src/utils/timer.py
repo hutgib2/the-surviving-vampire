@@ -1,10 +1,5 @@
 import pygame
 
-# TASK:
-# Create a function in Timer that return the current progress of the timer
-# i.e. how long its been since the last execution, proportional to the duration
-# e.g. if duration is 10s, and its been 5 seconds, it returns 0.5 == 5/10
-
 class Timer:
     def __init__(self, duration, func = None, repeat = None, autostart = False):
         self.duration = duration
