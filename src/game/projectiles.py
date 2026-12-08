@@ -102,9 +102,7 @@ class Explosion(pygame.sprite.Sprite):
     def update(self, dt):
         if pygame.time.get_ticks() - self.spawn_time >= self.lifetime:
             self.kill()
-        self.animate(dt)
-
-        
+        self.animate(dt)        
 
 class Orb(pygame.sprite.Sprite):
     def __init__(self, surf, pos, direction, groups):
